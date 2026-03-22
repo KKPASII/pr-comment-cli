@@ -45,18 +45,16 @@ pr-comment-cli는 GitHub PR의 review comment / issue comment를
 
 ## 🛠 기술 스택
 
-### ⚙️ Language / CLI
+### ⚙️ Core
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![argparse](https://img.shields.io/badge/argparse-4B8BBE?style=for-the-badge)
-![rich](https://img.shields.io/badge/Rich-FAE742?style=for-the-badge)
 
-### 🌐 API / Network
-![GitHub API](https://img.shields.io/badge/GitHub%20REST%20API-181717?style=for-the-badge&logo=github&logoColor=white)
+### 📦 Packaging
+![setuptools](https://img.shields.io/badge/setuptools-FFD43B?style=for-the-badge)
+![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=for-the-badge&logo=pypi&logoColor=white)
+
+### 🧩 Library
 ![Requests](https://img.shields.io/badge/Requests-20232A?style=for-the-badge)
-
-### 🗂 Data / Config
-![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
-![Pathlib](https://img.shields.io/badge/Pathlib-4B8BBE?style=for-the-badge)
+![Rich](https://img.shields.io/badge/Rich-FAE742?style=for-the-badge)
 
 ---
 
