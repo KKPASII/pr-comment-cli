@@ -14,7 +14,6 @@ PR/파일 기준으로 필터링하여 리뷰 흐름을 빠르게 확인할 수 
 pr-comment-cli는 GitHub PR의 review comment / issue comment를
 터미널 환경에서 효율적으로 탐색하기 위해 만든 Python 기반 CLI 도구입니다.
 
-GitHub 웹 UI에서 댓글 흐름을 따라가며 확인하는 과정이 번거롭다고 느껴,
 - PR 단위 조회
 - 내 PR 목록 조회
 - 특정 파일 기준 필터링
